@@ -1,4 +1,3 @@
-
 # Digital Storage Batch Analyzer
 
 number_of_files = int(input("Number of files: "))
@@ -44,8 +43,9 @@ print("\n----- STORAGE REPORT -----")
 
 print("Total files:", number_of_files)
 print("Total size (MB):", total_mb)
-print("Total size (GB):", round(total_gb, 2))
+print("Total size (GB):", round(total_gb, 3))
 print("Transfer time (seconds):", round(transfer_seconds, 2))
+print("Transfer time (hours):", round(transfer_seconds / 3600, 2))
 
 
 if total_gb <= available_gb:
