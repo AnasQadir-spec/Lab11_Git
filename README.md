@@ -1,4 +1,4 @@
-# Digital Storage Batch Analyzer - Main Version
+# Digital Storage Batch Analyzer
 
 ## Purpose
 A Python command-line tool that calculates total batch file size in MB and GB, checks if the files fit within available storage, and estimates transfer time and duration category based on connection speed.
